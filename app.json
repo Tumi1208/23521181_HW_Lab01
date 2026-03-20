@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "23521181_HW_Lab01",
-    "slug": "23521181_HW_Lab01",
+    "name": "Sentiment Analysis",
+    "slug": "sentiment-analysis",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
